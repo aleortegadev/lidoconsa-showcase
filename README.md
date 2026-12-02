@@ -23,7 +23,7 @@ Al ser el repositorio privado, el resultado es comprobable directamente sobre el
 
 ## Resultados medibles
 
-*Mediciones realizadas el 1 de diciembre de 2026 sobre la versión desplegada en producción.*
+*Mediciones realizadas el 2 de diciembre de 2026 sobre la versión desplegada en producción.*
 
 | Área | Resultado medido | Herramienta |
 | :--- | :--- | :--- |
@@ -32,7 +32,7 @@ Al ser el repositorio privado, el resultado es comprobable directamente sobre el
 | Prácticas recomendadas (Móvil) | `100` | PageSpeed Insights |
 | SEO (Móvil) | `100` | PageSpeed Insights |
 | Cabeceras de seguridad HTTP | `A+` | securityheaders.com |
-| Suite de pruebas sobre `dist/` | `16` tests (`183` aserciones E2E + `12` Challenger) en `~156 ms` | `node --test` |
+| Suite de pruebas sobre `dist/` | `16` tests (`183` aserciones E2E + `12` Challenger) en `~114 ms` | `node --test` |
 
 ![Vista de lidoconsa.es en escritorio](./assets/hero-desktop.png)
 ![Resultados de PageSpeed Insights en móvil](./assets/lighthouse.png)
