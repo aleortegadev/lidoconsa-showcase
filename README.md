@@ -37,7 +37,7 @@ Al ser el repositorio privado, el resultado es comprobable directamente sobre el
 ![Vista de lidoconsa.es en escritorio](./assets/hero-desktop.png)
 ![Resultados de PageSpeed Insights en móvil](./assets/lighthouse.png)
 ![Resultado A+ en SecurityHeaders](./assets/security-headers.png)
-![Ejecución de npm test en terminal](./assets/tests-terminal.svg)
+![Ejecución de npm test en terminal](./assets/tests-terminal.png)
 
 ---
 
