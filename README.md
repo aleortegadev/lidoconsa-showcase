@@ -32,12 +32,12 @@ Al ser el repositorio privado, el resultado es comprobable directamente sobre el
 | Prácticas recomendadas (Móvil) | `100` | PageSpeed Insights |
 | SEO (Móvil) | `100` | PageSpeed Insights |
 | Cabeceras de seguridad HTTP | `A+` | securityheaders.com |
-| Suite de pruebas sobre `dist/` | `16` tests (`183` aserciones E2E + `12` Challenger) en `~102 ms` | `node --test` |
+| Suite de pruebas sobre `dist/` | `16` tests (`183` aserciones E2E + `12` Challenger) en `~156 ms` | `node --test` |
 
-![Vista de lidoconsa.es](./assets/hero-desktop-mobile.png)
+![Vista de lidoconsa.es en escritorio](./assets/hero-desktop.png)
 ![Resultados de PageSpeed Insights en móvil](./assets/lighthouse.png)
 ![Resultado A+ en SecurityHeaders](./assets/security-headers.png)
-![Ejecución de npm test en terminal](./assets/tests-terminal.png)
+![Ejecución de npm test en terminal](./assets/tests-terminal.svg)
 
 ---
 
