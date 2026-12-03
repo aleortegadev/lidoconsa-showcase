@@ -144,4 +144,6 @@ test('Challenger: CSP Hardening (hash-based script-src, no unsafe-inline for scr
 
 ## Cómo trabajé
 
-He llevado el mantenimiento y la evolución técnica del proyecto de principio a fin: estructura, desarrollo, pruebas y despliegue en producción. Durante el proceso he utilizado herramientas de IA como apoyo para agilizar tareas repetitivas y ampliar casos de prueba, pero las decisiones de arquitectura, la configuración de cabeceras/CSP y la verificación en producción las reviso y pruebo siempre manualmente antes de dar un cambio por cerrado.
+Desarrollo y mantengo el sitio de principio a fin: requisitos, estructura, pruebas, despliegue y mantenimiento. En el día a día me apoyo en agentes de IA (Claude Code / Antigravity) para acelerar la implementación y ampliar la suite de pruebas.
+
+Lo que decido y verifico yo: la arquitectura, la configuración de cabeceras y CSP, qué se prueba y cómo, y la comprobación final en producción. Cada cambio pasa por `npm test` y por revisión manual antes de desplegar, y sigo profundizando en TypeScript y Node.js con cada iteración del proyecto.
